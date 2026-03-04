@@ -1,50 +1,93 @@
-# Welcome to your Expo app 👋
+# Calculadora de IMC
+
+Este é um projeto de aplicativo mobile desenvolvido em **React Native (Expo)**.  
+O app permite que o usuário insira peso e altura, calcule o IMC e veja a classificação correspondente.
+
+---git add README.md
+
+## 📥 Instalação do projeto
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/mardson000/calculadora-imc.git# Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+Entre na pasta do projeto:
 
-1. Install dependencies
+cd imc-app
 
-   ```bash
-   npm install
-   ```
+Instale as dependências:
 
-2. Start the app
+npm install
+🚀 Executando o app
 
-   ```bash
-   npx expo start
-   ```
+Inicie o servidor do Expo:
 
-In the output, you'll find options to open the app in a
+npx expo start
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+O Expo abrirá uma página no navegador com opções para executar o app:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Expo Go no celular (Android ou iOS)
 
-## Get a fresh project
+Emulador Android
 
-When you're ready, run:
+Simulador iOS (somente Mac)
 
-```bash
-npm run reset-project
-```
+No Expo Go, escaneie o QR code para abrir o app no celular.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+📱 Como usar o aplicativo
 
-## Learn more
+Digite seu peso (em kg) no campo correspondente.
 
-To learn more about developing your project with Expo, look at the following resources:
+Digite sua altura (em metros ou centímetros) no campo correspondente.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Clique em “Calcular IMC”.
 
-## Join the community
+O app exibirá:
 
-Join our community of developers creating universal apps.
+O valor do IMC com duas casas decimais
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+A classificação do IMC:
+
+Abaixo do peso
+
+Peso normal
+
+Sobrepeso
+
+Obesidade Grau I
+
+Obesidade Grau II
+
+Obesidade Grau III
+
+Uma mensagem curta relacionada ao resultado
+
+Clique em “Limpar” para resetar os campos e realizar um novo cálculo.
+
+⚠️ Validações
+
+Os campos não podem estar vazios.
+
+Altura e peso devem ser números positivos.
+
+Se a altura for digitada em centímetros, o app converte automaticamente para metros.
+
+📝 Autor
+
+Mardson Nogueira
+Projeto desenvolvido para atividade de React Native – Expo.
+
+Próximo passo: colocar no GitHub
+
+Salve o arquivo como README.md dentro da pasta do projeto (imc-app/).
+
+Abra o terminal Git Bash ou VS Code na pasta do projeto.
+
+Digite:
+
+git add README.md
+git commit -m "Adiciona README.md completo para entrega"
+git push
